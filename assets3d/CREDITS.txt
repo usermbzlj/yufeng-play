@@ -1,0 +1,15 @@
+御风 Yufeng · 三维素材与许可
+
+Cessna 172SP
+This work is based on "FREE Cessna 172SP" (https://sketchfab.com/3d-models/free-cessna-172sp-c9cadc2f026946da8cf9715a683739e9) by NLM (https://sketchfab.com/NLM-Group) licensed under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/).
+See C172-LICENSE.txt. Adapted for Yufeng. Repacked as GLB, omitted original textures and ground accessories, changed paint and glass, rescaled the airframe and added flight-driven surfaces, propeller and instruments.
+
+Baggage Tractor and Carts · tevy
+https://tevy.dev/models/baggage-tractor
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Adapted articulation, wheels, materials and cargo visibility at runtime.
+
+Rendering and asset decoding
+Three.js · https://threejs.org/ · MIT · THREE-LICENSE.txt
+meshoptimizer · https://github.com/zeux/meshoptimizer · MIT · MESHOPT-LICENSE.txt
+Basis Universal · https://github.com/BinomialLLC/basis_universal · Apache 2.0 · basis/LICENSE.txt
