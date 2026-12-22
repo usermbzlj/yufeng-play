@@ -16,7 +16,7 @@ Converted to GLB, transformed into metric coordinates, removed advertising and l
 Airport Terminal and Ground Operations · 3DAssets.dev
 https://3dassets.dev/packs/airport-terminal-and-ground-operations
 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
-Control tower and jet bridge converted to indexed meshes, rescaled for local stand geometry and adapted materials.
+Control Tower, Jet Bridge, Pushback Tug, Belt Loader and Passenger Air Stairs converted to indexed meshes. Rescaled and adapted materials for local stand geometry, articulated belt and passenger steps.
 
 Ground materials · Poly Haven · CC0 1.0 https://polyhaven.com/license
 Aerial Asphalt 01 by Rob Tuytel https://polyhaven.com/a/aerial_asphalt_01
