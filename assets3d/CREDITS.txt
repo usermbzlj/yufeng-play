@@ -9,6 +9,21 @@ https://tevy.dev/models/baggage-tractor
 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
 Adapted articulation, wheels, materials and cargo visibility at runtime.
 
+Airbus A320neo
+This work is based on "A320neo" (https://sketchfab.com/3d-models/a320neo-b14863d4091e41e6abe25832a0af3b00) by pranav27 (https://sketchfab.com/pranav27) licensed under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/).
+Converted to GLB, transformed into metric coordinates, removed advertising and labels, split controls, nacelles and fans for animation, added paint, landing gear and details.
+
+Airport Terminal and Ground Operations · 3DAssets.dev
+https://3dassets.dev/packs/airport-terminal-and-ground-operations
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Control tower and jet bridge converted to indexed meshes, rescaled for local stand geometry and adapted materials.
+
+Ground materials · Poly Haven · CC0 1.0 https://polyhaven.com/license
+Aerial Asphalt 01 by Rob Tuytel https://polyhaven.com/a/aerial_asphalt_01
+Smooth Concrete Floor by Dimitrios Savva https://polyhaven.com/a/smooth_concrete_floor
+Grass Ground by Charlotte Baglioni https://polyhaven.com/a/grass_ground
+1K diffuse maps tiled and blended with lighting, surface wear and weather.
+
 Rendering and asset decoding
 Three.js · https://threejs.org/ · MIT · THREE-LICENSE.txt
 meshoptimizer · https://github.com/zeux/meshoptimizer · MIT · MESHOPT-LICENSE.txt
