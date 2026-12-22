@@ -24,6 +24,11 @@ Smooth Concrete Floor by Dimitrios Savva https://polyhaven.com/a/smooth_concrete
 Grass Ground by Charlotte Baglioni https://polyhaven.com/a/grass_ground
 1K diffuse maps tiled and blended with lighting, surface wear and weather.
 
+Airplane Passenger Seat Row · Mint
+https://mint.gg/free-3d-models/airplane-passenger-seat-row
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Converted textures to WebP and generated tangents. Adapted scale and orientation, instanced rows, added tray tables and seat pockets.
+
 Rendering and asset decoding
 Three.js · https://threejs.org/ · MIT · THREE-LICENSE.txt
 meshoptimizer · https://github.com/zeux/meshoptimizer · MIT · MESHOPT-LICENSE.txt
