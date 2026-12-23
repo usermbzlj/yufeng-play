@@ -3,7 +3,11 @@
 本目录下的 A320 驾驶舱模型来自 [radebit/flight-simulator](https://github.com/radebit/flight-simulator) 的 `public/models/a320/cockpit.glb`，该模型由 [FlightGear A320-family](https://github.com/legoboyvdlp/A320-family)（固定在提交 `fec1ecba767c8fffd145337b27012e89c01e3ade`）的 AC3D 几何和贴图转换而来。
 
 - 版权与许可见 `NOTICE.txt`、`LICENSE.txt`：模型资产采用 GNU GPL version 2。
-- 本页使用的 `cockpit-opt.glb` 是 `cockpit.glb` 的优化版本，修改方式：使用 glTF Transform 4.5.1 执行 `optimize`（`--join true --palette true --prune true --texture-compress webp --texture-size 1024 --simplify false --compress false`），把 1223 个独立网格合为 29 个网格，并把贴图转成 1024 的 WebP；没有改变几何形状和材质外观的意图。它只用于 P0 架构与素材对比样机，不是正式游戏模型。
-- 上游模型与转换脚本可从上述仓库获取，完整 GPL-2.0 许可证文本随本目录提供。
+- 为保留驾驶舱可交互性，模型被拆成两份：
+  - `cockpit-static-hd.glb` / `cockpit-static-mobile.glb`：去掉 39 个独立屏幕与操纵件后，其余静态几何用 glTF Transform 4.5.1 合批（25 个网格，约 437k 三角形）。`hd` 档恢复 4K `fd_glare.png`（刻字材质改连续透明 BLEND）并把 `fd_main/fd_buttons/fd_other/Pedestal_low/fd_leather` 恢复到 2K PNG；`mobile` 档用 2K 标字（遮光板刻字仍为连续透明）。
+  - `cockpit-interactive.glb`：保留 39 个命名节点（9 块主屏幕、主仪表面、侧杆、起落架/襟翼手柄、推力手柄、脚蹬、警告按钮等）；只保留这些节点所需几何与材质，贴图压到 1024 WebP，约 1.3 MB。运行时屏幕材质被替换为独立 CanvasTexture。
+- 与旧版 `cockpit-opt.glb`（29 网格）相比，修订版没有让可交互部件混入合批：原来的总三角形数仍是 **438,982**；两份模型合计 25+39=64 个网格。
+- 原始 `cockpit.glb` 的 1K 标字在白字边缘出现 MASK 硬裁切粘连（见 `REVISION.md`），因此不能简单用单档 1K WebP 上线；两档贴图是当前样机的取舍，KTX2/Basis 和更细的 LOD 留待 P1。
+- 上游模型与转换脚本可从上述仓库获取，完整 GPL-2.0 许可证文本随本目录提供。脚本见 `proto/scripts/build_interactive_split.mjs` 与 `proto/scripts/build_cockpit_variants.mjs`。
 - 环境 HDRI：`kloofendal_48d_partly_cloudy_puresky_1k.hdr`，来自 [Poly Haven](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)，CC0。
 - 页面与渲染代码：御风 P0 实验代码（Three.js r188，PlayCanvas 2.24.3），不是正式御风游戏代码。
