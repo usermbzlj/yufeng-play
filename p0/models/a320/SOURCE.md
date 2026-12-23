@@ -5,8 +5,8 @@
 - 版权与许可见 `NOTICE.txt`、`LICENSE.txt`：模型资产采用 GNU GPL version 2。
 - 为保留驾驶舱可交互性，模型被拆成两份：
   - `cockpit-static-hd.glb` / `cockpit-static-mobile.glb`：去掉 39 个独立屏幕与操纵件后，其余静态几何用 glTF Transform 4.5.1 合批（25 个网格，约 437k 三角形）。`hd` 档恢复 4K `fd_glare.png`（刻字材质改连续透明 BLEND）并把 `fd_main/fd_buttons/fd_other/Pedestal_low/fd_leather` 恢复到 2K PNG；`mobile` 档用 2K 标字（遮光板刻字仍为连续透明）。
-  - `cockpit-interactive.glb`：保留 39 个命名节点（9 块主屏幕、主仪表面、侧杆、起落架/襟翼手柄、推力手柄、脚蹬、警告按钮等）；只保留这些节点所需几何与材质，贴图压到 1024 WebP，约 1.3 MB。运行时屏幕材质被替换为独立 CanvasTexture。
-- 与旧版 `cockpit-opt.glb`（29 网格）相比，修订版没有让可交互部件混入合批：原来的总三角形数仍是 **438,982**；两份模型合计 25+39=64 个网格。
+  - `cockpit-interactive.glb`：保留 41 个命名节点（9 块主屏幕、主仪表面、侧杆、起落架/襟翼手柄、推力手柄、脚蹬、警告按钮等）；只保留这些节点所需几何与材质，贴图压到 1024 WebP，约 1.3 MB。运行时屏幕材质被替换为独立 CanvasTexture。
+- 与旧版 `cockpit-opt.glb`（29 网格）相比，修订版没有让可交互部件混入合批：原来的总三角形数仍是 **438,982**；两份模型合计 25+41=66 个网格。
 - 原始 `cockpit.glb` 的 1K 标字在白字边缘出现 MASK 硬裁切粘连（见 `REVISION.md`），因此不能简单用单档 1K WebP 上线；两档贴图是当前样机的取舍，KTX2/Basis 和更细的 LOD 留待 P1。
 - 上游模型与转换脚本可从上述仓库获取，完整 GPL-2.0 许可证文本随本目录提供。脚本见 `proto/scripts/build_interactive_split.mjs` 与 `proto/scripts/build_cockpit_variants.mjs`。
 - 环境 HDRI：`kloofendal_48d_partly_cloudy_puresky_1k.hdr`，来自 [Poly Haven](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)，CC0。
