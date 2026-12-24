@@ -9,5 +9,12 @@
 - 与旧版 `cockpit-opt.glb`（29 网格）相比，修订版没有让可交互部件混入合批：原来的总三角形数仍是 **438,982**；两份模型合计 25+42=67 个网格。
 - 原始 `cockpit.glb` 的 1K 标字在白字边缘出现 MASK 硬裁切粘连（见 `REVISION.md`），因此不能简单用单档 1K WebP 上线；两档贴图是当前样机的取舍，KTX2/Basis 和更细的 LOD 留待 P1。
 - 上游模型与转换脚本可从上述仓库获取，完整 GPL-2.0 许可证文本随本目录提供。脚本见 `proto/scripts/build_interactive_split.mjs` 与 `proto/scripts/build_cockpit_variants.mjs`。
-- 环境 HDRI：`kloofendal_48d_partly_cloudy_puresky_1k.hdr`，来自 [Poly Haven](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)，CC0。
+- 环境 HDRI：`（不再分发未使用的程序化环境 HDRI）`，来自 [Poly Haven](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)，CC0。
 - 页面与渲染代码：御风 P0 实验代码（Three.js r188，PlayCanvas 2.24.3），不是正式御风游戏代码。
+
+
+## 修改材料与随附源码（GPL-2.0）
+- `source/build_interactive_split.mjs`、`source/build_cockpit_variants.mjs`：把 FlightGear 静态 GLB 拆成 25 个静态网格 + 42 个交互节点、生成 3 档贴图变体的脚本。
+- `source/model-layout.json`：交互件轴心/轴与屏幕定义参考。
+- `LICENSE.txt`、`NOTICE.txt`：GPL-2.0 全文与上游修改说明。
+- 运行期修改见 `src/view/three/a320Cockpit.ts`（动态屏幕、点击命中、灯光、Meshopt 解码）与 `src/view/three/aircraftScene.ts`。
