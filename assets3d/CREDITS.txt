@@ -29,6 +29,14 @@ https://mint.gg/free-3d-models/airplane-passenger-seat-row
 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
 Converted textures to WebP and generated tangents. Adapted scale and orientation, instanced rows, added tray tables and seat pockets.
 
+Microsoft Rocketbox Avatar Library
+https://github.com/microsoft/Microsoft-Rocketbox
+Copyright (c) 2020 Microsoft. MIT · ROCKETBOX-LICENSE.txt
+Seventeen avatars posed as seated passengers, simplified, textures merged and converted to WebP (scripts/assets/seat_passengers.py).
+
+FlightGear C172P Cockpit
+Based on c172p-team/c172p. Licensed under GNU GPL version 2.0; see c172p-fg/LICENSE.txt and c172p-fg/SOURCE.md.
+
 FlightGear A320-family Cockpit
 Based on FlightGear A320-family (https://github.com/legoboyvdlp/A320-family, commit fec1ecba767c8fffd145337b27012e89c01e3ade), converted by radebit/flight-simulator (https://github.com/radebit/flight-simulator). Licensed under GNU GPL version 2.0; see a320fg/LICENSE.txt and a320fg/NOTICE.txt. Adapted for Yufeng: split into 25 static meshes + 42 interactive nodes, 9 live CanvasTexture displays, ParkBrk label overlay, live avionics. Source and modification notes: a320fg/SOURCE.md. Not affiliated with or endorsed by Airbus, FlightGear or SAS.
 

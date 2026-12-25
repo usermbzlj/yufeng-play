@@ -1,0 +1,2 @@
+FlightGear C172P Detailed · https://github.com/c172p-team/c172p · commit 66ae50bd092ab2487caea3f53fbee7640920cdb9 · GNU GPL version 2 (LICENSE.txt)
+Adapted for Yufeng: AC3D parts converted to one glTF (scripts/assets/c172p_cockpit.py, ac3d.py), static parts merged by texture, textures converted to WebP, radio and autopilot displays redrawn at run time. Not affiliated with or endorsed by Cessna or FlightGear.
