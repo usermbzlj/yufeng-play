@@ -1,0 +1,3 @@
+FlightGear A380-omega · https://github.com/LincolnWorks-FlightGear/A380-omega · GNU GPL version 2 (LICENSE.txt)
+Models: Tapaninen; systems and instruments: Narendran Muraleedharan. RELICENSING.txt is the upstream note (May 31, 2015) moving the flight deck from CC BY-NC 3.0 to GPL v2. The headers of ohp.xml and flightdeck.xml upstream still carry the older CC BY-NC text; confirm with the authors before any commercial release.
+Adapted for Yufeng: AC3D parts converted to one glTF (scripts/assets/a380_cockpit.py, ac3d.py), static parts merged by texture, textures converted to WebP, displays and FCU windows redrawn at run time. Not affiliated with or endorsed by Airbus or FlightGear.
