@@ -1,0 +1,592 @@
+a || ˈ e ɪ
+aab || ˈ ɑː b
+aal || ˈ ɑː l
+above || ə bˈ ʌ v
+accelerate || ɐ k sˈ ɛ l ɚ ɹˌ e ɪ t
+advise || ɐ d vˈ a ɪ z
+afr || ˈ æ f ɚ
+after || ˈ æ f t ɚ
+again || ɐ ɡˈ ɛ n
+agenda || ɐ d ʒˈ ɛ n d ə
+ahead || ɐ hˈ ɛ d
+ai || ˌ e ɪˈ a ɪ
+air || ˈ ɛ ɹ
+airborne || ˈ ɛ ɹ b oː ɹ n
+aircraft || ˈ ɛ ɹ k ɹ æ f t
+airfrans || ˈ ɛ ɹ f ɹ ə n z
+airport || ˈ ɛ ɹ p oː ɹ t
+alerting || ɐ lˈ ɜː ɾ ɪ ŋ
+alfa || ˈ æ l f ə
+alpha || ˈ æ l f ə
+alt || ˈ ɑː l t
+altcap || ˈ ɔː l t k æ p
+alternate || ɔː l tˈ ɜː n ə t
+altitude || ˈ æ l t ɪ tˌ uː d
+american || ɐ mˈ ɛ ɹ ɪ k ə n
+and || æ n d
+angeles || ˈ æ n d ʒ ə l ɪ s
+app || ˈ æ p
+application || ˌ æ p l ɪ kˈ e ɪ ʃ ə n
+appr || ɐ pˈ ɚ
+approach || ɐ p ɹˈ o ʊ t ʃ
+are || ɑː ɹ
+around || ɚ ɹˈ a ʊ n d
+arr || ˈ ɑː ɹ
+arrival || ɚ ɹˈ a ɪ v ə l
+as || æ z
+assign || ɐ sˈ a ɪ n
+at || æ t
+atc || ˈ æ t k
+atis || ˈ æ ɾ i z
+auto || ˈ ɔː ɾ o ʊ
+available || ɐ vˈ e ɪ l ə b ə l
+axm || ˈ æ k s ə m
+b || bˈ iː
+back || bˈ æ k
+baw || bˈ ɔː
+bc || bˌ iː sˈ iː
+bearer || bˈ ɛ ɹ ɚ
+behind || b ᵻ hˈ a ɪ n d
+beijing || b e ɪ d ʒˈ ɪ ŋ
+bha || bˈ ɑː
+blocked || b lˈ ɑː k t
+boolean || bˈ uː l i ə n
+braking || b ɹˈ e ɪ k ɪ ŋ
+bravo || b ɹˈ ɑː v o ʊ
+broken || b ɹˈ o ʊ k ə n
+buddha || bˈ uː d ə
+bust || bˈ ʌ s t
+by || bˈ a ɪ
+c || sˈ iː
+ca || kˈ ɑː
+cabin || kˈ æ b ɪ n
+cal || kˈ æ l
+calm || kˈ ɑː m
+cap || kˈ æ p
+capital || kˈ æ p ɪ ɾ ə l
+cargo || kˈ ɑː ɹ ɡ o ʊ
+cathay || kˈ æ θ e ɪ
+caution || kˈ ɔː ʃ ə n
+cb || sˌ iː bˈ iː
+cc || sˌ iː sˈ iː
+cca || sˌ iː sˌ iːˈ e ɪ
+cdd || sˌ iː dˌ iː dˈ iː
+cdg || sˌ iː dˌ iː d ʒˈ iː
+ced || sˈ ɛ d
+ces || sˌ iːˌ iːˈ ɛ s
+cessna || sˈ ɛ s n ə
+cf || sˌ iːˈ ɛ f
+cfd || sˌ iːˌ ɛ f dˈ iː
+changi || t ʃˈ æ ŋ ɡ i
+changsha || t ʃˈ æ ŋ ʃ ə
+changshui || t ʃˈ æ ŋ ʃ j uː i
+charles || t ʃˈ ɑː ɹ l z
+charlie || t ʃˈ ɑː ɹ l i
+chatter || t ʃˈ æ ɾ ɚ
+check || t ʃˈ ɛ k
+checkin || t ʃˈ ɛ k ɪ n
+checklist || t ʃˈ ɛ k l ɪ s t
+chengdu || t ʃˈ ɛ ŋ ɡ d uː
+chh || sˌ iːˌ e ɪ t ʃˈ e ɪ t ʃ
+china || t ʃˈ a ɪ n ə
+cl || sˌ iːˈ ɛ l
+clear || k lˈ ɪ ɹ
+clearance || k lˈ ɪ ɹ ə n s
+cleared || k lˈ ɪ ɹ d
+climb || k lˈ a ɪ m
+climbing || k lˈ a ɪ m ɪ ŋ
+code || kˈ o ʊ d
+configuration || k ə n fˌ ɪ ɡ j ɚ ɹˈ e ɪ ʃ ə n
+contact || kˈ ɑː n t æ k t
+content || kˈ ɑː n t ɛ n t
+continue || k ə n tˈ ɪ n j uː
+continuing || k ə n tˈ ɪ n j uː ɪ ŋ
+copilot || kˈ o ʊ p a ɪ l ə t
+correct || k ɚ ɹˈ ɛ k t
+cpa || sˌ iː pˌ iːˈ e ɪ
+cqh || sˌ iː k jˌ uːˈ e ɪ t ʃ
+crashed || k ɹˈ æ ʃ t
+cross || k ɹˈ ɔ s
+cruise || k ɹˈ uː z
+csc || sˌ iːˌ ɛ s sˈ iː
+csn || sˌ iːˌ ɛ sˈ ɛ n
+csz || sˌ iːˌ ɛ s zˈ iː
+ctr || sˌ iː tˌ iːˈ ɑː ɹ
+cxa || sˌ iːˌ ɛ k sˈ e ɪ
+d || dˈ iː
+da || dˈ ɑː
+dad || dˈ æ d
+dadad || dˈ æ d æ d
+dadada || d æ dˈ ɑː d ə
+dadcdf || dˈ æ d k d f
+dae || dˈ iː
+dal || dˈ æ l
+dc || dˌ iː sˈ iː
+dcd || dˌ iː sˌ iː dˈ iː
+dcdcdc || dˌ iː sˌ iː dˈ iː sˌ iː dˌ iː sˈ iː
+dd || dˌ iː dˈ iː
+de || d ə
+decimal || dˈ ɛ s ɪ m ə l
+decomp || dˈ iː k ɑː m p
+degrees || d ᵻ ɡ ɹˈ iː z
+del || dˈ ɛ l
+delay || d ᵻ lˈ e ɪ
+delta || dˈ ɛ l t ə
+dep || dˈ ɛ p
+departure || d ᵻ pˈ ɑː ɹ t ʃ ɚ
+desc || dˈ ɛ s k
+descend || d ᵻ sˈ ɛ n d
+descent || d ᵻ sˈ ɛ n t
+details || d iː tˈ e ɪ l z
+dew || dˈ uː
+df || dˌ iːˈ ɛ f
+direct || d ᵻ ɹˈ ɛ k t
+dispatch || d ɪ s pˈ æ t ʃ
+diversion || d a ɪ vˈ ɜː ʒ ə n
+divert || d a ɪ vˈ ɜː t
+dkh || dˌ iː kˌ e ɪˈ e ɪ t ʃ
+dlh || dˌ iːˌ ɛ lˈ e ɪ t ʃ
+down || dˈ a ʊ n
+dual || dˈ uː ə l
+due || dˈ uː
+duty || dˈ uː ɾ i
+dynasty || dˈ a ɪ n ɐ s t i
+e || ˈ iː
+ea || ˈ iː
+east || ˈ iː s t
+eastern || ˈ iː s t ɚ n
+easy || ˈ iː z i
+echo || ˈ ɛ k o ʊ
+ee || ˈ iː
+ef || ˈ ɛ f
+eg || fˌ ɔː ɹ ɛ ɡ zˈ æ m p ə l
+eight || ˈ e ɪ t
+eighteen || ˈ e ɪ t iː n
+eighty || ˈ e ɪ ɾ i
+elec || ᵻ lˈ ɛ k
+eleven || ᵻ lˈ ɛ v ə n
+emerg || ɪ mˈ ɜː ɡ
+emergency || ɪ mˈ ɜː d ʒ ə n s i
+en || ˈ ɛ n
+end || ˈ ɛ n d
+eng || ˈ ɛ ŋ
+engine || ˈ ɛ n d ʒ ɪ n
+engines || ˈ ɛ n d ʒ ɪ n z
+enter || ˈ ɛ n t ɚ
+entered || ˈ ɛ n t ɚ d
+error || ˈ ɛ ɹ ɚ
+estab || ɪ s tˈ æ b
+established || ɪ s tˈ æ b l ɪ ʃ t
+eva || ˈ iː v ə
+events || ᵻ vˈ ɛ n t s
+expect || ɛ k s pˈ ɛ k t
+extend || ɛ k s tˈ ɛ n d
+ezy || ˈ ɛ z i
+f || ˈ ɛ f
+fa || fˈ ɑː
+facing || fˈ e ɪ s ɪ ŋ
+failure || fˈ e ɪ l ɪ ɹ
+fc || ˌ ɛ f sˈ iː
+feet || fˈ iː t
+few || f jˈ uː
+fifteen || fˈ ɪ f t iː n
+fifty || fˈ ɪ f t i
+fin || fˈ ɪ n
+final || fˈ a ɪ n ə l
+fire || fˈ a ɪ ɚ
+first || fˈ ɜː s t
+five || fˈ a ɪ v
+fl || ˌ ɛ fˈ ɛ l
+flameout || f lˈ e ɪ m a ʊ t
+flaps || f lˈ æ p s
+flare || f lˈ ɛ ɹ
+fleet || f lˈ iː t
+flight || f lˈ a ɪ t
+flx || ˌ ɛ fˌ ɛ lˈ ɛ k s
+fly || f lˈ a ɪ
+flying || f lˈ a ɪ ɪ ŋ
+fog || fˈ ɑː ɡ
+follow || fˈ ɑː l o ʊ
+following || fˈ ɑː l o ʊ ɪ ŋ
+for || f ɔː ɹ
+forced || fˈ oː ɹ s t
+forty || fˈ ɔː ɹ ɾ i
+four || fˈ oː ɹ
+fourteen || fˈ oː ɹ t iː n
+foxtrot || fˈ ɑː k s t ɹ ɑː t
+francisco || f ɹ æ n sˈ ɪ s k o ʊ
+from || f ɹ ʌ m
+full || fˈ ʊ l
+g || d ʒˈ iː
+ga || ɡˈ ɑː
+gaulle || ɡˈ ɔː l
+give || ɡˈ ɪ v
+glide || ɡ lˈ a ɪ d
+gnd || d ʒˌ iːˌ ɛ n dˈ iː
+go || ɡˈ o ʊ
+goaround || ɡˈ ɔː ɹ a ʊ n d
+going || ɡˈ o ʊ ɪ ŋ
+golf || ɡˈ ɑː l f
+gone || ɡˈ ɔ n
+gonggar || ɡˈ ɔ ŋ ɡ ɚ
+granted || ɡ ɹˈ æ n t ᵻ d
+ground || ɡ ɹˈ a ʊ n d
+gs || d ʒˌ iːˈ ɛ s
+gscap || d ʒˈ iː s kˈ æ p
+h || ˈ e ɪ t ʃ
+hainan || hˈ e ɪ n ə n
+hand || hˈ æ n d
+handoff || hˈ æ n d ɔ f
+have || hˈ æ v
+heading || hˈ ɛ d ɪ ŋ
+heathrow || hˈ iː θ ɹ o ʊ
+heavy || hˈ ɛ v i
+hehua || hˈ ɛ h j uː ə
+held || hˈ ɛ l d
+hillary || hˈ ɪ l ɚ ɹ i
+hke || ˌ e ɪ t ʃ kˌ e ɪˈ iː
+hold || hˈ o ʊ l d
+holding || hˈ o ʊ l d ɪ ŋ
+hong || hˈ ɑː ŋ
+hongkong || hˈ ɑː ŋ k ɑː ŋ
+hotel || h o ʊ tˈ ɛ l
+huanghua || h j uːˈ æ ŋ h j uː ə
+hundred || hˈ ʌ n d ɹ ɪ d
+hurt || hˈ ɜː t
+i || ˈ a ɪ
+ice || ˈ a ɪ s
+id || a ɪ dˈ iː
+ident || ˈ a ɪ d ə n t
+idle || ˈ a ɪ d ə l
+ils || ˈ ɪ l z
+immediately || ɪ mˈ iː d ɪ ə t l i
+in || ˈ ɪ n
+incursion || ɪ ŋ kˈ ɜː ʃ ə n
+india || ˈ ɪ n d i ə
+information || ˌ ɪ n f ɚ mˈ e ɪ ʃ ə n
+initial || ɪ nˈ ɪ ʃ ə l
+instructions || ɪ n s t ɹˈ ʌ k ʃ ə n z
+international || ˌ ɪ n t ɚ nˈ æ ʃ ə n ə l
+it || ɪ t
+j || d ʒˈ e ɪ
+json || d ʒˈ e ɪ sˈ ɑː n
+juliett || d ʒˌ uː l ɪˈ ɛ t
+juneyao || d ʒ uː nˈ a ɪ a ʊ
+k || kˈ e ɪ
+kilo || kˈ iː l o ʊ
+kilometers || k ɪ lˈ ɑː m ɪ ɾ ɚ z
+kind || kˈ a ɪ n d
+knots || nˈ ɑː t s
+kong || kˈ ɑː ŋ
+kuala || k wˈ ɑː l ɐ
+kunming || kˈ ʌ n ə m ɪ ŋ
+l || ˈ ɛ l
+land || lˈ æ n d
+landed || lˈ æ n d ᵻ d
+landing || lˈ æ n d ɪ ŋ
+lane || lˈ e ɪ n
+lapse || lˈ æ p s
+late || lˈ e ɪ t
+leave || lˈ iː v
+level || lˈ ɛ v ə l
+lhasa || lˈ ɑː s ə
+light || lˈ a ɪ t
+lights || lˈ a ɪ t s
+lijiang || lˈ ɪ d ʒ j ɑː ŋ
+lima || lˈ iː m ɐ
+line || lˈ a ɪ n
+lineup || lˈ a ɪ n ʌ p
+lke || ˌ ɛ l kˌ e ɪˈ iː
+lmhj || ˌ ɛ lˌ ɛ mˌ e ɪ t ʃ d ʒˈ e ɪ
+london || lˈ ʌ n d ə n
+los || lˌ ɑː s
+ls || ˌ ɛ lˈ ɛ s
+lucky || lˈ ʌ k i
+lufthansa || l ʌ f θˈ æ n s ə
+lumpur || lˈ ʌ m p ʊ ɹ
+m || ˈ ɛ m
+maintain || m e ɪ n tˈ e ɪ n
+malaysian || m ə lˈ e ɪ ʒ ə n
+malpensa || mˌ æ l pˈ ɛ n s ə
+mas || mˈ æ s
+math || mˈ æ θ
+mayday || mˈ e ɪ d e ɪ
+mct || ˌ ɛ m sˌ iː tˈ iː
+me || mˈ iː
+meters || mˈ iː ɾ ɚ z
+mike || mˈ a ɪ k
+milan || m ɪ lˈ æ n
+minutes || mˈ ɪ n ɪ t s
+missed || mˈ ɪ s t
+mist || mˈ ɪ s t
+model || mˈ ɑː d ə l
+moderate || mˈ ɑː d ɚ ɹ ə t
+more || mˈ oː ɹ
+n || ˈ ɛ n
+nearest || nˈ ɪ ɹ ɪ s t
+negative || nˈ ɛ ɡ ə tˌ ɪ v
+neo || nˈ iː o ʊ
+nepal || n ɛ pˈ ɔː l
+nine || nˈ a ɪ n
+niner || nˈ a ɪ n ɚ
+nineteen || nˈ a ɪ n t iː n
+ninety || nˈ a ɪ n t i
+no || nˈ o ʊ
+none || nˈ ʌ n
+north || nˈ ɔː ɹ θ
+nose || nˈ o ʊ z
+not || nˈ ɑː t
+november || n o ʊ vˈ ɛ m b ɚ
+o || ˈ o ʊ
+observed || ə b zˈ ɜː v d
+occupied || ˈ ɑː k j ʊ pˌ a ɪ d
+of || ʌ v
+off || ˈ ɔ f
+on || ˈ ɔ n
+one || wˌ ʌ n
+onto || ˈ ɑː n t ʊ
+open || ˈ o ʊ p ə n
+opposite || ˈ ɑː p ə zˌ ɪ t
+or || ˈ ɔː ɹ
+oscar || ˈ ɑː s k ɚ
+other || ˈ ʌ ð ɚ
+out || ˈ a ʊ t
+overcast || ˌ o ʊ v ɚ kˈ æ s t
+own || ˈ o ʊ n
+p || pˈ iː
+pan || pˈ æ n
+papa || pˈ ɑː p ə
+parked || pˈ ɑː ɹ k t
+passing || pˈ æ s ɪ ŋ
+past || pˈ æ s t
+path || pˈ æ θ
+pending || pˈ ɛ n d ɪ ŋ
+perf || pˈ ɜː f
+phrase || f ɹˈ e ɪ z
+pick || pˈ ɪ k
+pilot || pˈ a ɪ l ə t
+pitch || pˈ ɪ t ʃ
+place || p lˈ e ɪ s
+planned || p lˈ æ n d
+player || p lˈ e ɪ ɚ
+point || pˈ ɔ ɪ n t
+pos || pˈ ɑː s
+position || p ə zˈ ɪ ʃ ə n
+post || pˈ o ʊ s t
+power || pˈ a ʊ ɚ
+present || p ɹˈ ɛ z ə n t
+pressure || p ɹˈ ɛ ʃ ɚ
+priority || p ɹ a ɪˈ ɔː ɹ ᵻ ɾ i
+problem || p ɹˈ ɑː b l ə m
+proceed || p ɹ ə sˈ iː d
+pudong || p jˈ uː d ɑː ŋ
+pull || pˈ ʊ l
+push || pˈ ʊ ʃ
+pushback || pˈ ʊ ʃ b æ k
+q || k jˈ uː
+qnh || k jˌ uːˌ ɛ nˈ e ɪ t ʃ
+qrh || k jˌ uːˌ ɑː ɹ ɹˈ e ɪ t ʃ
+quebec || k w ᵻ bˈ ɛ k
+r || ˈ ɑː ɹ
+radar || ɹˈ e ɪ d ɑː ɹ
+radio || ɹˈ e ɪ d ɪˌ o ʊ
+rain || ɹˈ e ɪ n
+ray || ɹˈ e ɪ
+readback || ɹˈ iː d b æ k
+ready || ɹˈ ɛ d i
+record || ɹˈ ɛ k ɚ d
+recovery || ɹ ᵻ kˈ ʌ v ɚ ɹ i
+red || ɹˈ ɛ d
+reduction || ɹ ᵻ dˈ ʌ k ʃ ə n
+reject || ɹ ᵻ d ʒˈ ɛ k t
+rejected || ɹ ᵻ d ʒˈ ɛ k t ᵻ d
+releasing || ɹ ᵻ lˈ iː s ɪ ŋ
+relit || ɹ ᵻ lˈ ɪ t
+report || ɹ ᵻ pˈ oː ɹ t
+req || ɹˈ ɛ k
+request || ɹ ᵻ k wˈ ɛ s t
+restore || ɹ ᵻ s tˈ oː ɹ
+resume || ɹ ᵻ zˈ uː m
+reverse || ɹ ᵻ vˈ ɜː s
+rich || ɹˈ ɪ t ʃ
+ridge || ɹˈ ɪ d ʒ
+rmp || ˌ ɑː ɹ ɹˌ ɛ m pˈ iː
+rna || ˌ ɑː ɹ ɹˌ ɛ nˈ e ɪ
+roger || ɹˈ ɑː d ʒ ɚ
+roll || ɹˈ o ʊ l
+rollout || ɹˈ o ʊ l a ʊ t
+romeo || ɹˈ o ʊ m ɪˌ o ʊ
+rotate || ɹ o ʊ tˈ e ɪ t
+route || ɹˈ a ʊ t
+royal || ɹˈ ɔ ɪ ə l
+rto || ˌ ɑː ɹ tˌ iːˈ o ʊ
+runway || ɹˈ ʌ n w e ɪ
+rwy || ˌ ɑː ɹ dˌ ʌ b ə l jˌ uː wˈ a ɪ
+s || ˈ ɛ s
+san || sˌ æ n
+sanyi || sˈ æ n ɪ i
+say || sˈ e ɪ
+scattered || s kˈ æ ɾ ɚ d
+see || sˈ iː
+seen || sˈ iː n
+serious || sˈ ɪ ɹ i ə s
+services || sˈ ɜː v ɪ s ᵻ z
+session || sˈ ɛ ʃ ə n
+settings || sˈ ɛ ɾ ɪ ŋ z
+seven || sˈ ɛ v ə n
+seventeen || sˈ ɛ v ə n tˌ iː n
+seventy || sˈ ɛ v ə n t i
+shandong || ʃˈ æ n d ɑː ŋ
+shanghai || ʃ æ ŋ hˈ a ɪ
+shear || ʃˈ ɪ ɹ
+shenzhen || ʃˈ ɛ n ʒ ə n
+short || ʃˈ ɔː ɹ t
+shuangliu || ʃ jˈ uː ɐ ŋ ɡ lˌ ɪ uː
+shuttle || ʃˈ ʌ ɾ ə l
+sia || ʒˈ ə
+sichuan || sˈ ɪ t ʃ j uː ə n
+sierra || s iːˈ ɛ ɹ ə
+sim || sˈ ɪ m
+singapore || sˈ ɪ ŋ ɡ ɐ pˌ oː ɹ
+six || sˈ ɪ k s
+sixteen || sˈ ɪ k s t iː n
+sixty || sˈ ɪ k s t i
+sky || s kˈ a ɪ
+slice || s lˈ a ɪ s
+slope || s lˈ o ʊ p
+smoke || s mˈ o ʊ k
+snow || s nˈ o ʊ
+south || sˈ a ʊ θ
+southern || sˈ ʌ ð ɚ n
+southwest || s a ʊ θ wˈ ɛ s t
+speed || s pˈ iː d
+speedbird || s pˈ iː d b ɜː d
+spring || s p ɹˈ ɪ ŋ
+squawk || s k wˈ ɔː k
+squawking || s k wˈ ɔː k ɪ ŋ
+srs || ˌ ɛ sˌ ɑː ɹ ɹˈ ɛ s
+stabilized || s tˈ e ɪ b ɪ lˌ a ɪ z d
+stall || s tˈ ɔː l
+stand || s tˈ æ n d
+standard || s tˈ æ n d ɚ d
+standby || s tˈ æ n d b a ɪ
+start || s tˈ ɑː ɹ t
+step || s tˈ ɛ p
+still || s tˈ ɪ l
+stop || s tˈ ɑː p
+stopped || s tˈ ɑː p t
+stopping || s tˈ ɑː p ɪ ŋ
+straight || s t ɹˈ e ɪ t
+string || s t ɹˈ ɪ ŋ
+stripe || s t ɹˈ a ɪ p
+super || sˈ uː p ɚ
+surface || sˈ ɜː f ɪ s
+swa || s wˈ ɑː
+swiss || s wˈ ɪ s
+swr || ˌ ɛ s dˌ ʌ b ə l jˌ uːˈ ɑː ɹ
+system || sˈ ɪ s t ə m
+t || tˈ iː
+tailwind || tˈ e ɪ l w ɪ n d
+taiwan || t a ɪ wˈ ɑː n
+take || tˈ e ɪ k
+takeoff || tˈ e ɪ k ɔ f
+tango || tˈ æ ŋ ɡ o ʊ
+taoyuan || tˈ a ʊ j uː ə n
+taxi || tˈ æ k s i
+taxilane || tˈ æ k s ɪ lˌ e ɪ n
+taxiway || tˈ æ k s ɪ wˌ e ɪ
+technical || tˈ ɛ k n ɪ k ə l
+temperature || tˈ ɛ m p ɹ ɪ t ʃ ɚ
+ten || tˈ ɛ n
+tenzing || tˈ ɛ n z ɪ ŋ
+terrain || t ɚ ɹˈ e ɪ n
+text || tˈ ɛ k s t
+the || ð ə
+thirteen || θˈ ɜː t iː n
+thirty || θˈ ɜː ɾ i
+this || ðˈ ɪ s
+thousand || θˈ a ʊ z ə n d
+three || θ ɹˈ iː
+thrust || θ ɹˈ ʌ s t
+thunderstorm || θˈ ʌ n d ɚ s tˌ oː ɹ m
+time || tˈ a ɪ m
+to || t uː
+toga || tˈ o ʊ ɡ ə
+topdown || tˈ ɑː p d a ʊ n
+touchdown || tˈ ʌ t ʃ d a ʊ n
+tow || tˈ o ʊ
+tr || tˌ iːˈ ɑː ɹ
+traffic || t ɹˈ æ f ɪ k
+transition || t ɹ æ n sˈ ɪ ʃ ə n
+tribhuvan || t ɹˈ ɪ b h j uː vˌ æ n
+tune || tˈ uː n
+tuned || tˈ uː n d
+turb || tˈ ɜː b
+turbulence || tˈ ɜː b j ʊ l ə n s
+twelve || t wˈ ɛ l v
+twenty || t wˈ ɛ n t i
+two || tˈ uː
+twr || tˌ iː dˌ ʌ b ə l jˌ uːˈ ɑː ɹ
+type || tˈ a ɪ p
+types || tˈ a ɪ p s
+u || jˈ uː
+ual || jˈ uː ə l
+unable || ʌ nˈ e ɪ b ə l
+uniform || jˈ uː n ɪ fˌ ɔː ɹ m
+united || j uː nˈ a ɪ ɾ ᵻ d
+units || jˈ uː n ɪ t s
+up || ˈ ʌ p
+user || jˈ uː z ɚ
+utc || jˌ uː tˌ iː sˈ iː
+v || vˈ iː
+vacate || vˈ e ɪ k e ɪ t
+vacated || vˈ e ɪ k e ɪ ɾ ᵻ d
+vector || vˈ ɛ k t ɚ
+vectored || vˈ ɛ k t ɚ d
+vectors || vˈ ɛ k t ɚ z
+vh || vˌ iːˈ e ɪ t ʃ
+via || vˈ a ɪ ə
+victor || vˈ ɪ k t ɚ
+view || v jˈ uː
+vir || vˈ ɜː
+virgin || vˈ ɜː d ʒ ɪ n
+visibility || vˌ ɪ z ᵻ bˈ ɪ l ᵻ ɾ i
+vn || vˌ iːˈ ɛ n
+voice || vˈ ɔ ɪ s
+vs || vˌ iːˈ ɛ s
+w || dˈ ʌ b ə l jˌ uː
+wait || wˈ e ɪ t
+waiting || wˈ e ɪ ɾ ɪ ŋ
+wake || wˈ e ɪ k
+warn || wˈ ɔː ɹ n
+way || wˈ e ɪ
+we || w iː
+weather || wˈ ɛ ð ɚ
+west || wˈ ɛ s t
+when || wˌ ɛ n
+whiskey || wˈ ɪ s k i
+who || hˈ uː
+will || wˈ ɪ l
+wind || wˈ ɪ n d
+windshear || wˈ ɪ n d ʃ ɪ ɹ
+with || w ɪ ð
+world || wˈ ɜː l d
+wrong || ɹˈ ɔ ŋ
+ws || dˌ ʌ b ə l jˌ uːˈ ɛ s
+wx || dˌ ʌ b ə l jˌ uːˈ ɛ k s
+x || ˈ ɛ k s
+xiamen || zˈ a ɪ ə mˌ ɛ n
+xray || ˈ ɛ k s ɹˈ e ɪ
+y || wˈ a ɪ
+yankee || jˈ æ ŋ k iː
+you || j uː
+your || j ʊ ɹ
+yufeng || jˌ uː fˈ ʌ ŋ
+z || zˈ iː
+zero || zˈ i ə ɹ o ʊ
+zh || zˌ iːˈ e ɪ t ʃ
+zhangjiajie || ʒˈ æ ŋ d ʒ ɪˌ e ɪ d ʒ i
+zk || zˌ iː kˈ e ɪ
+zm || zˌ iːˈ ɛ m
+zone || zˈ o ʊ n
+zulu || zˈ uː l uː
