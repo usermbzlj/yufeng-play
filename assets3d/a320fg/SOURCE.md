@@ -20,3 +20,4 @@
 - `source/model-layout.json`：交互件轴心/轴与屏幕定义参考。
 - `LICENSE.txt`、`NOTICE.txt`：GPL-2.0 全文与上游修改说明。
 - 运行期修改见 `src/view/three/a320Cockpit.ts`（动态屏幕、点击命中、灯光、Meshopt 解码）与 `src/view/three/aircraftScene.ts`。
+- `scripts/assets/fix_labels.mjs`：在 `fix_fans.mjs` 之后运行，改正写错的标牌（L TK PUMPS、货舱灭火 AFT）、挪开被按钮挡住的字、去掉护盖中间压字的细条、灭火手柄改白字。
