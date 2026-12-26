@@ -33,6 +33,7 @@ Microsoft Rocketbox Avatar Library
 https://github.com/microsoft/Microsoft-Rocketbox
 Copyright (c) 2020 Microsoft. MIT · ROCKETBOX-LICENSE.txt
 Seventeen avatars posed as seated passengers, simplified, textures merged and converted to WebP (scripts/assets/seat_passengers.py).
+Two business avatars posed standing as cabin crew (scripts/assets/stand_crew.py).
 
 FlightGear C172P Cockpit
 Based on c172p-team/c172p. Licensed under GNU GPL version 2.0; see c172p-fg/LICENSE.txt and c172p-fg/SOURCE.md.
