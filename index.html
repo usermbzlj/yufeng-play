@@ -4662,8 +4662,10 @@ uniform highp int fixture;
 out vec3 position;
 flat out vec4 material;
 out vec3 soft;
+out float lift;
 void main(){
   vec3 p = orientation*(vertex.xyz*size);
+  lift=clamp(vertex.y,-.1,.04);
   if(surface==3) {
     p.xz-=sun.xz*max(0.,p.y+shadowHeight)/max(.14,sun.y);
     p.y=0.;
@@ -4693,6 +4695,7 @@ void main(){
 in vec3 position;
 flat in vec4 material;
 in vec3 soft;
+in float lift;
 uniform float alpha;
 // 林线和雪线，米
 uniform vec2 alpine;
@@ -4707,7 +4710,9 @@ out vec4 frag;
 float crag(vec2 q){return noise(q/170.)+.5*noise(q/61.)+.24*noise(q/19.);}
 void main(){
   // 距镜头几十厘米的仪表板与几十公里外的机场共用同一深度缓冲。
-  gl_FragDepth=log2(1.+1./gl_FragCoord.w)/17.;
+  // 道面只比周边场地、场地只比野地高十几厘米，几公里外深度分不清，跑道会被草地咬成一块一块。
+  // 让下面的层按距离往后退千分之一二，上面的层永远压得住。场面里草地、道面、标线各差一两厘米，按铺的高度依次退。
+  gl_FragDepth=log2(1.+(surface==1?1.0026:surface==5?1.002:surface==2?1.+.012*(.04-lift):1.)/gl_FragCoord.w)/17.;
   // 远处的粗地形让开细地形已经铺好的那一块
   if(surface==1&&position.x>hole.x&&position.z>hole.y&&position.x<hole.z&&position.z<hole.w)discard;
   if(surface==3){frag=vec4(.021,.044,.067,alpha);return;}
@@ -4722,6 +4727,8 @@ void main(){
     float halo=(.16+.2*(1.-exp(-weather.x*900.)))*exp(-r*3.6)*(1.-r)+exp(-r*r*mix(45.,26.,night));
     float power=exp(-d*weather.x*.5)*(.3+1.75*night*night)*min(1.,sqrt(2600./max(1.,d)));
     if(fixture==1)power*=night*1.7;
+    // 白天离远了看不见场面灯，不会在高空连成一片亮线
+    if(fixture==2)power*=mix(1.-smoothstep(1200.,5000.,d),1.,smoothstep(.25,.7,night));
     vec3 core=mix(material.rgb,vec3(1.),.55*exp(-r*r*90.)*night);
     // 过曝时先保住色相：蓝灯仍是蓝的，不会一亮就发青。
     float peak=halo*2.*power;
