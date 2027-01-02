@@ -1,0 +1,7 @@
+## 语音与声音设计（2026-12-30 本地试听版）
+
+- 中文实时通话使用 [vits-zh-hf-fanchen-C](https://huggingface.co/csukuangfj/vits-zh-hf-fanchen-C) 和该模型的字音表。见 [sherpa-onnx 模型说明](https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html)。该中文模型的再分发许可待核实。只在本地和桌面版提供，不作为已获授权的发布素材；公开试玩站不带它，那里中文只出字幕。
+- 英文使用 [Kitten TTS 2 Pico](https://huggingface.co/KittenML/kitten-tts-2-pico)，版本 a5632deac7d92f6178db814d933eba746a97f2dc。取英文 int4 模型、四个声线的音色向量、音素表和美式英语词典，另补飞行读音。项目标注 Apache-2.0，许可文本随附于 public/audio/speech/APACHE-2.0.txt。
+- 模型处理见 scripts/assets/speech.py。源目录下的 fanchen/ 放中文 ONNX、tokens.txt 和 lexicon.txt，英文模型及 voices_en.npz、vocab.json 放源目录根部，g2p/cmu_misaki_us.json 存为 cmu.json。中文卷积参数按通道压缩到 8 位，英文声线按长度分档抽取。推理运行库为 [ONNX Runtime Web 1.22.0](https://github.com/microsoft/onnxruntime/tree/v1.22.0)，三个运行文件取自同版 npm 包 dist/，MIT 许可随附于 ORT-LICENSE.txt。
+- 副驾驶标准英文喊话 first-officer.mp3 由 OpenAI Sound 制作，38 句，裁切和响度整理后由 src/audio/officer.json 定位。effects/ 下的撞击、落水、摩擦、起火、救援和舱内机械音效同样由 Sound 制作，按事件剪辑。上述声音为新生成素材。机载报高和近地警告沿用前述 FlightGear 录音。
+- 旧版 Piper 动态人声、拼接广播和旧喊话音轨已撤下。
